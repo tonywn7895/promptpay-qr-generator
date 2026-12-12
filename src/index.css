@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #edf4fa;
+  color: #102e52;
+  font: 16px/1.55 system-ui, sans-serif;
+}
+
+main {
+  width: min(440px, 92%);
+  margin: 6vh auto;
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 16px 48px #12396114;
+}
+
+header {
+  background: #103d71;
+  color: white;
+  padding: 18px 7%;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+header span { color: #96e5fa; font-weight: 400; }
+form { padding: 24px 7% 28px; }
+h1 { font-size: 26px; margin: 0 0 20px; }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+
+input, button {
+  font: inherit;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #b8cadd;
+  border-radius: 10px;
+}
+
+input:focus { outline: 2px solid #1473ca; }
+input[aria-invalid="true"] { border-color: #b22432; }
+small { display: block; min-height: 26px; color: #b22432; }
+
+button {
+  cursor: pointer;
+  background: #075bbd;
+  color: white;
+  border: 0;
+  font-weight: 600;
+}
+
+button:hover { background: #064894; }
+
+section {
+  display: grid;
+  justify-items: center;
+  border-top: 1px dashed #b8cadd;
+  padding: 14px 0 24px;
+  font-size: 22px;
+}
+
+svg { max-width: 100%; height: auto; }
